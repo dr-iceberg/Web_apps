@@ -1,0 +1,78 @@
+html {
+ background-color: #7398bd;
+}
+body {
+ height: 10vh;
+ margin: 1;
+}
+.main-container {
+ height: 100%;
+ display: flex;
+ align-items: top;
+ justify-content: center;
+}
+
+.h1{
+    align-content: center;
+}
+
+.author
+{
+    color: #ecab08;
+}
+
+.image{
+    scale: 50%;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+.container {
+  display: flex;
+  overflow: hidden;
+}
+
+.square1 {
+  height: 100px;
+  width: 100px;
+  background-color: #555;
+  margin: 10px;
+}
+
+.square2 {
+  height: 100px;
+  width: 100px;
+  background-color: #1801e2;
+  margin: 10px;
+}
+
+.square3 {
+  height: 100px;
+  width: 100px;
+  background-color: #8502ff;
+  margin: 10px;
+
+}
+.square4 {
+  height: 100px;
+  width: 100px;
+  background-color: #ff000d;
+  margin: 10px;
+}
+
+.square5 {
+  height: 100px;
+  width: 100px;
+  background-color: #ffee00;
+  margin: 10px;
+  background-image: url("fat_giraffe2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: multiply;
+  object-fit: contain;
+  display: block;
+}
